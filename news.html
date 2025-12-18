@@ -1,0 +1,172 @@
+<HTML>
+    <HEAD>
+        <TITLE>News Articles for Kids</TITLE>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+        <style>
+            body {
+                font-family: 'Poppins', sans-serif;
+                background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+                margin: 0;
+                padding: 20px;
+                color: #333;
+            }
+            h1 {
+                text-align: center;
+                font-size: 2.5em;
+                color: white;
+                text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+                margin-bottom: 40px;
+                animation: slideIn 1s ease-out;
+            }
+            .articles-container {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                gap: 20px;
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+            .article {
+                background: rgba(255, 255, 255, 0.9);
+                border-radius: 15px;
+                padding: 20px;
+                box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+                backdrop-filter: blur(10px);
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+                overflow: hidden;
+                animation: fadeInUp 0.8s ease-out forwards;
+            }
+            .article:nth-child(1) { animation-delay: 0.2s; }
+            .article:nth-child(2) { animation-delay: 0.4s; }
+            .article:nth-child(3) { animation-delay: 0.6s; }
+            .article:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 40px rgba(31, 38, 135, 0.5);
+            }
+            .article img {
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+                border-radius: 10px;
+                margin-bottom: 15px;
+                transition: transform 0.3s ease;
+            }
+            .article:hover img {
+                transform: scale(1.05);
+            }
+            .article h2 {
+                color: #4a4a4a;
+                margin-bottom: 10px;
+                font-size: 1.5em;
+            }
+            .article p {
+                line-height: 1.6;
+                color: #666;
+            }
+            details {
+                margin-top: 15px;
+            }
+            details summary {
+                cursor: pointer;
+                color: #FF6B6B;
+                font-weight: 600;
+                font-size: 1em;
+                transition: color 0.3s ease;
+            }
+            details summary:hover {
+                color: #4ECDC4;
+            }
+            details p {
+                margin-top: 10px;
+                color: #555;
+            }
+            @keyframes slideIn {
+                from { transform: translateX(-100%); opacity: 0; }
+                to { transform: translateX(0); opacity: 1; }
+            }
+            @keyframes fadeInUp {
+                from { opacity: 0; transform: translateY(30px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+            .search-container {
+                text-align: center;
+                margin-bottom: 30px;
+            }
+            .search-form {
+                display: inline-block;
+                background: rgba(255, 255, 255, 0.9);
+                border-radius: 25px;
+                padding: 10px;
+                box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+                backdrop-filter: blur(10px);
+            }
+            .search-input {
+                border: none;
+                padding: 10px 15px;
+                border-radius: 20px;
+                font-size: 16px;
+                width: 250px;
+                outline: none;
+                font-family: 'Poppins', sans-serif;
+            }
+            .search-button {
+                background: linear-gradient(45deg, #FF6B6B, #4ECDC4);
+                color: white;
+                border: none;
+                padding: 10px 20px;
+                border-radius: 20px;
+                cursor: pointer;
+                font-size: 16px;
+                font-weight: 600;
+                margin-left: 10px;
+                transition: transform 0.3s ease;
+            }
+            .search-button:hover {
+                transform: scale(1.05);
+            }
+        </style>
+    </HEAD>
+    <BODY>
+        <H1>Latest News Articles for Kids</H1>
+        <div class="search-container">
+            <form class="search-form" action="https://www.google.com/search" method="get" target="_blank">
+                <input type="text" name="q" class="search-input" placeholder="Search the web...">
+                <button type="submit" class="search-button">Search</button>
+            </form>
+        </div>
+        <div class="articles-container">
+            <div class="article">
+                <img src="https://c02.purpledshub.com/uploads/sites/41/2020/12/T-rex-5e53289.jpg" alt="Dinosaur illustration">
+                <h2>The Amazing World of Dinosaurs</h2>
+                <p>Dinosaurs were some of the most fascinating creatures to ever live on Earth. They roamed the planet millions of years ago and came in all shapes and sizes. Some were as small as chickens, while others were as tall as buildings!</p>
+                <details>
+                    <summary>Read More</summary>
+                    <p>Dinosaurs lived during the Mesozoic Era, which lasted from about 252 to 66 million years ago. This era is divided into three periods: the Triassic (when dinosaurs first appeared), the Jurassic (when many giant dinosaurs roamed), and the Cretaceous (when dinosaurs were at their peak). There were over 1,000 different species of dinosaurs! Some were meat-eaters like the fierce Velociraptor with its sharp claws, or the huge Spinosaurus with a sail on its back. Plant-eaters included the long-necked Diplodocus that could reach leaves high in trees, and the armored Triceratops with three horns on its head.</p>
+                    <p>Scientists learn about dinosaurs from fossils, which are the remains or traces of ancient life preserved in rock. Paleontologists dig up bones, footprints, eggs, and even poop (called coprolites)! The most famous dinosaur fossil site is in the Badlands of South Dakota, USA. Dinosaurs went extinct about 66 million years ago, likely because of a giant asteroid that hit Earth, causing dust clouds that blocked the sun and killed plants and animals. Some scientists think volcanoes also played a role. Today, birds are the only living descendants of dinosaurs!</p>
+                    <p>Fun fact: The smallest dinosaur was about the size of a chicken, while the largest, Argentinosaurus, weighed as much as 15 elephants! Dinosaurs had different skin textures too - some had feathers like birds, others had scaly skin. If you visit a museum, you can see real dinosaur skeletons and learn even more about these amazing creatures that ruled Earth for millions of years.</p>
+                </details>
+            </div>
+            <div class="article">
+                <img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Space exploration">
+                <h2>Exploring Space: The Journey to Mars</h2>
+                <p>Scientists and astronauts are working hard to explore space and learn more about our solar system. One of the most exciting missions is the journey to Mars, where we hope to find signs of life and understand more about the Red Planet.</p>
+                <details>
+                    <summary>Read More</summary>
+                    <p>Mars is the fourth planet from the Sun and gets its red color from iron oxide (rust) on its surface. It's about half the size of Earth but has the largest volcano in the solar system - Olympus Mons, which is three times taller than Mount Everest! Mars has two small moons called Phobos and Deimos, and polar ice caps made of water and carbon dioxide. The planet has seasons like Earth, but a year on Mars is almost twice as long because it takes longer to orbit the Sun.</p>
+                    <p>Space agencies like NASA, ESA (European Space Agency), and private companies like SpaceX are planning to send humans to Mars. The journey takes 6-9 months using powerful rockets. Rovers like Curiosity (which landed in 2012) and Perseverance (2021) have explored Mars' surface, drilling rocks and looking for signs of ancient life. Perseverance even carries a helicopter called Ingenuity that can fly in Mars' thin atmosphere! Future plans include building habitats for astronauts to live in, growing food in greenhouses, and mining resources like water ice.</p>
+                    <p>Exploring Mars helps us learn about our solar system and prepare for future space travel. Scientists want to know if Mars ever had liquid water (there are dried-up riverbeds and lakes), and if life could have existed there. Mars has huge dust storms that can cover the entire planet! Astronauts will need special suits to protect them from radiation and extreme cold. One day, Mars could become a second home for humans, with cities and colonies. Space exploration inspires kids like you to become scientists, engineers, and astronauts!</p>
+                </details>
+            </div>
+            <div class="article">
+                <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Recycling bins">
+                <h2>The Importance of Recycling</h2>
+                <p>Recycling is a simple way to help protect our planet. By reusing materials like paper, plastic, and glass, we can reduce waste and conserve natural resources. Everyone can do their part to make the world a cleaner place!</p>
+                <details>
+                    <summary>Read More</summary>
+                    <p>Recycling turns used materials into new products instead of throwing them away. Paper from old newspapers can be made into new notebooks or cardboard boxes. Plastic bottles can become fleece jackets, park benches, or even new bottles. Glass jars can be melted down to make new glass containers. Metal cans can be turned into new cans or car parts. Recycling saves energy - making aluminum from recycled cans uses 95% less energy than making it from raw materials!</p>
+                    <p>Every year, people around the world recycle billions of tons of materials. In the United States alone, recycling saves enough energy to power 10 million homes. But sadly, only about 30% of waste gets recycled globally. The rest goes to landfills or pollutes oceans. Plastic pollution is a big problem - there are giant "garbage patches" in the oceans where plastic breaks down into tiny pieces that fish eat, and then we eat the fish!</p>
+                    <p>You can help by sorting your trash at home: put paper in one bin, plastics and metals in another, and glass in a third. Many schools have recycling programs too. Composting food scraps creates nutrient-rich soil for gardens. Some cities have "zero waste" goals, aiming to recycle or reuse everything. Recycling isn't just good for the planet - it creates jobs in recycling plants and helps communities. Fun fact: The first recycling program in the US started in 1897 in New York City! By recycling, you're helping protect animals, save resources, and keep our Earth clean for future generations.</p>
+                </details>
+            </div>
+        </div>
+    </BODY>
+</HTML>

@@ -1,0 +1,83 @@
+<HTML>
+    <HEAD>
+        <TITLE>News for Kids</TITLE>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+        <style>
+            body {
+                font-family: 'Poppins', sans-serif;
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: white;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                min-height: 100vh;
+                text-align: center;
+            }
+            .container {
+                max-width: 800px;
+                padding: 20px;
+                background: rgba(255, 255, 255, 0.1);
+                border-radius: 15px;
+                box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+                backdrop-filter: blur(10px);
+                animation: fadeIn 1s ease-in;
+            }
+            h1 {
+                font-size: 3em;
+                margin-bottom: 20px;
+                text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            }
+            p {
+                font-size: 1.2em;
+                line-height: 1.6;
+                margin: 15px 0;
+            }
+            .hero-image {
+                width: 200px;
+                height: 200px;
+                border-radius: 50%;
+                margin: 20px 0;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+                animation: bounce 2s infinite;
+            }
+            button {
+                background: linear-gradient(45deg, #FF6B6B, #4ECDC4);
+                color: white;
+                padding: 15px 30px;
+                border: none;
+                border-radius: 25px;
+                cursor: pointer;
+                font-size: 18px;
+                font-weight: 600;
+                transition: all 0.3s ease;
+                box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            }
+            button:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+            }
+            @keyframes fadeIn {
+                from { opacity: 0; transform: translateY(20px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+            @keyframes bounce {
+                0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+                40% { transform: translateY(-10px); }
+                60% { transform: translateY(-5px); }
+            }
+        </style>
+    </HEAD>
+    <BODY>
+        <div class="container">
+            <H1>Welcome to News for Kids!</H1>
+            <img src="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Happy kids reading news" class="hero-image">
+            <P>This website is dedicated to providing news stories that are easy to understand for children. We cover a variety of topics including science, history, current events, and more!</P>
+            <P>Our goal is to make learning about the world fun and engaging. We use simple language and colorful images to help explain complex ideas.</P>
+            <P>Feel free to explore our articles and share them with your friends and family!</P>
+            <button onclick="location.href='news.html'">Explore Articles</button>
+        </div>
+    </BODY>
+</HTML>
